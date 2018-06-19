@@ -10,6 +10,7 @@ General steps for [[installing from source|Installing-from-source]].
 ## Configuration
 Directions and explanations for [[configuring|Configuration]] the Colorado College Scholarship Graph
 
-## Using with Docker in Production
+## Using in Production
+Directions for deploying [Colorado College Scholarship Database][CC_SCHOLARS] in a [[production|Production]] environment using [Docker](https://docker.com) and Docker Compose.
 
 [CC_SCHOLARS]: https://scholars.coloradocollege.edu/
