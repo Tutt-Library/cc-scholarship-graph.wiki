@@ -6,7 +6,7 @@ Colorado College's current VMWare environment.
 1.  Change to the `cd /opt/cc-scholarship-graph` directory and pull in the latest changes ,
     `git pull origin master`. 
 1.  Rebuild the **tutt-library/scholarship-graph** image with the latest changes:
-    `docker build --no-cache -t tutt-library/scholarship-graph .`
+    `docker build --no-cache -t tuttlibrary/scholarship-graph .`
 1.  Change directories to `cd /opt/production-services` that also runs CC's [Digital Repository](https://digitalccbeta.coloradocollege.edu/) Docker Compose environment for Tutt Library.
     The **production-services** is the cloned repository hosted at [https://github.com/Tutt-Library/production-services.git](https://github.com/Tutt-Library/production-services.git).
 1.  Pull the latest changes using git: `git pull origin master`
