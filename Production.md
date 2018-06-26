@@ -23,5 +23,12 @@ Colorado College's current VMWare environment.
 >> requests.delete(TRIPLESTORE_URL)
 </pre>
 
+1. Load RDF turtle files from [Tiger Catalog](https://github.com/Tutt-Library/tiger-catalog) 
+
+<pre>
+
+</pre>
+
+1. Load RDF turtle files from [Scholarship Graph](https://github.com/Tutt-Library/cc-scholarship-graph.git)
     
     
