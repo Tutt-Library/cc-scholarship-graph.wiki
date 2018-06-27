@@ -32,7 +32,10 @@ Colorado College's current VMWare environment.
                  "{path-to-tiger-catalog-repo}/KnowledgeGraph/cc-2017-2018.ttl",
                  "{path-to-tiger-catalog-repo}/KnowledgeGraph/cc-2018-2019.ttl"]:
         with open(path, 'rb') as fo:
-            requests.post(TRIPLESTORE_URL, data=fo.read(), headers={"Content-Type": "text/turtle"})
+            result = requests.post(TRIPLESTORE_URL, 
+                                   data=fo.read(), 
+                                   headers={"Content-Type": "text/turtle"})
+            print(result.status_code)
 
 </pre>
 
@@ -43,5 +46,8 @@ Colorado College's current VMWare environment.
                  "{path-to-cc-scholarship-repo}/data/creative-works.ttl",
                  "{path-to-cc-scholarship-repo}/data/cc-fast-subjects.ttl"]:
         with open(path, 'rb') as fo:
-            requests.post(TRIPLESTORE_URL, data=fo.read(), headers={"Content-Type": "text/turtle"})
+            result = requests.post(TRIPLESTORE_URL, 
+                                   data=fo.read(), 
+                                   headers={"Content-Type": "text/turtle"})
+            print(result.status_code)
 </pre>    
